@@ -1,0 +1,8 @@
+newmtl wood
+Kd 0.62 0.36 0.18
+newmtl metal
+Kd 0.42 0.48 0.52
+newmtl hazard
+Kd 0.92 0.62 0.08
+newmtl toolgun
+Kd 0.22 0.34 0.48
