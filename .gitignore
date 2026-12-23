@@ -1,0 +1,8 @@
+build/
+*.z64
+*.v64
+*.n64
+*.elf
+*.dfs
+n64_inst/
+.DS_Store
