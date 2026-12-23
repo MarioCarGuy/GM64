@@ -1,0 +1,37 @@
+{
+  "name": "GM64 Original Sandbox Asset Pack",
+  "version": "0.1",
+  "texture_size": "16x16",
+  "textures": [
+    "brick_16x16.png",
+    "concrete_16x16.png",
+    "dirt_16x16.png",
+    "glass_16x16.png",
+    "grass_16x16.png",
+    "hazard_16x16.png",
+    "metal_16x16.png",
+    "rubber_16x16.png",
+    "toolgun_16x16.png",
+    "wood_16x16.png"
+  ],
+  "models": [
+    "barrel.obj",
+    "chair.obj",
+    "crate.obj",
+    "sandbox_buggy.obj",
+    "table.obj",
+    "table_top.obj",
+    "toolgun.obj",
+    "traffic_cone.obj"
+  ],
+  "sounds": [
+    "footstep.wav",
+    "impact_heavy.wav",
+    "impact_small.wav",
+    "jump.wav",
+    "spawn_prop.wav",
+    "tool_select.wav",
+    "ui_click.wav"
+  ],
+  "status": "assets created; runtime integration not yet performed"
+}
